@@ -1,0 +1,20 @@
+{
+  "employees": [
+    {
+      "name": "resmi",
+      "email": "resmirmenonrrm@gmail.com",
+      "department": "cse",
+      "position": "web developer",
+      "salary": "20000",
+      "id": 1
+    },
+    {
+      "name": "kavya",
+      "email": "kavya@gmail.com",
+      "department": "electrical",
+      "position": "designer",
+      "salary": "65755",
+      "id": 2
+    }
+  ]
+}
